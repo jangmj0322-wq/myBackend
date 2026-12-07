@@ -1,0 +1,7 @@
+pyproject.toml
+workspace1.egg-info/PKG-INFO
+workspace1.egg-info/SOURCES.txt
+workspace1.egg-info/dependency_links.txt
+workspace1.egg-info/entry_points.txt
+workspace1.egg-info/requires.txt
+workspace1.egg-info/top_level.txt

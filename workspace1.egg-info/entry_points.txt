@@ -1,0 +1,2 @@
+[console_scripts]
+workspace1 = workspace1:main
